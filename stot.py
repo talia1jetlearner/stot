@@ -1,0 +1,11 @@
+from tkinter import*
+window= Tk()
+window.title("Speech to Text")
+window.geometry("400x200")
+title= Label(window,text="Voice to Speech",font="Arial 20")
+text= Entry(window)
+b= Button(window,text="Voice to text")
+title.place(x=100,y=20)
+text.place(x=140,y=60)
+b.place(x=160,y=100)
+window.mainloop()
